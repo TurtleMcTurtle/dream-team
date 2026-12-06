@@ -46,7 +46,7 @@
     "tailwindcss-animate": "^1.0.7"
   },
   "devDependencies": {
-    "@azure/static-web-apps-cli": "^2.0.4",
+    "@azure/static-web-apps-cli": "^2.1.0",
     "@eslint/js": "^9.17.0",
     "@types/node": "^22.15.21",
     "@types/react": "^18.3.22",
